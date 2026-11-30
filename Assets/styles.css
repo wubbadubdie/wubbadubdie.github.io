@@ -191,5 +191,5 @@ div.flex-container > div {
 .sticker{
     position: fixed;
     left: 0;
-    bottom: 580px;
+    bottom: 80%;
 }
