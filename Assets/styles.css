@@ -87,7 +87,7 @@ header {
     width: 100%;
     transform: translateX(-50%);
 
-    width: 5000px;
+    width: 500px;
     margin: auto;
     font-family: "Share Tech Mono", monospace;
     border-radius: 8px;
@@ -146,9 +146,6 @@ div.flex-container > div {
         max-width: 100%;
         margin: 0 auto;     
     }
-
-    .POVITSME{
-    }
 }
 
 /*make images click through so they dont disrupt*/
@@ -156,6 +153,12 @@ div.flex-container > div {
     pointer-events: none;
     opacity: 0.5;
 }
+
+.click-through-disable:hover{
+    pointer-events:all;
+    opacity: 1;
+}
+
 
 /*background designs*/
 .greycontainer{
@@ -183,4 +186,10 @@ div.flex-container > div {
     border-radius: 8px;
     padding: 20px;
 
+}
+
+.sticker{
+    position: fixed;
+    left: 0;
+    bottom: 580px;
 }
