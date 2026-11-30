@@ -8,10 +8,9 @@ ul.topnav {
   justify-content: center;
   align-items: center;
   list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: rgba(245, 245, 220, 0.2);
-  
+  margin: 20px;
+  padding: 0;  
+  background-color: rgba(71, 71, 71, 0.5) ;
 }
 
 /* Style links in topnav */
@@ -36,14 +35,11 @@ body {
 }
 
 header {
+    display: flex;
+    justify-content: center;
     text-align: center;
-    background-color: rgba(245, 245, 220, 0.2);
-    width: 500px;
-    padding: 20px;
-    margin: auto;
-    margin-bottom: 20px;
     font-family: 'Tiny5 Duo';
-    color: #ff0000;
+    color: #ffa500;
 }
 
 .wrapper{
@@ -90,10 +86,9 @@ footer {
     width: 100%;
     transform: translateX(-50%);
 
-    width: 500px;
+    width: 5000px;
     margin: auto;
     font-family: "Share Tech Mono", monospace;
-    background-color: rgba(245, 245, 220, 0.2);
     border-radius: 8px;
 }
 
@@ -109,8 +104,8 @@ footer {
 
 .funnylamb{
     position: fixed;
-    left: 85%;
-    bottom: 3%;
+    right: 10px;
+    bottom: 40px;
 }
 
 div.flex-container {
@@ -123,7 +118,7 @@ div.flex-container > div {
   margin: 10px;
 }
 
-@media screen and (max-width:600px) {
+@media screen and (max-width:1200px) {
   div.flex-container {
     flex-direction: column;
     justify-content: center;
@@ -138,12 +133,26 @@ div.flex-container > div {
 .greycontainer{
     background-color: rgb(71, 71, 71);
     height: auto;
-    width: 300px;
+    width: 450px;
     border: 15px solid rgb(65, 65, 65) ;
     border-radius: 8px;
-    padding: 10px;
+    padding: 20px;
 }
 
 .orangefont{
     color: #ffa500;
+}
+
+.rise{
+    margin-bottom: 50px;
+}
+
+.greycontainer2{
+    background-color: rgb(71, 71, 71);
+    height: auto;
+    width: 850px;
+    border: 15px solid rgb(65, 65, 65) ;
+    border-radius: 8px;
+    padding: 20px;
+
 }
