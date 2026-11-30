@@ -1,8 +1,15 @@
+/* fix padding issues*/
 * {
   box-sizing: border-box;
+  overflow-x: clip;
 }
 
-/* Style the topnav */
+img:hover{
+    opacity: 0.5;
+}
+
+/*navigation customization edited from w3schools*/
+
 ul.topnav {
   display: flex;
   justify-content: center;
@@ -13,20 +20,18 @@ ul.topnav {
   background-color: rgba(71, 71, 71, 0.5) ;
 }
 
-/* Style links in topnav */
 ul.topnav li a {
   display: block;
   color: #f1f1f1;
   padding: 14px 16px;
-  text-decoration: none;
-}
+  text-decoration: none;}
 
-/* Change color on hover */
 ul.topnav li a:hover {
   background-color: #dddddd;
   color: black;
 }
 
+/*make sure background image covers the entire page*/
 body {
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -34,6 +39,7 @@ body {
     background-position: center;
 }
 
+/*decorates the header*/
 header {
     display: flex;
     justify-content: center;
@@ -42,24 +48,18 @@ header {
     color: #ffa500;
 }
 
+/* to space out the pages*/
 .wrapper{
     text-align: center;
     margin: 0 auto;
     padding: 20px;
 }
 
-footer {    
-}
-
 .beigefont {
     color: #f5f5dc;
 }
 
-.tagline{
-
-}
-
-
+/*fonts used sourced from google fonts*/
 .share-tech-mono-regular {
   font-family: "Share Tech Mono", monospace;
   font-weight: 400;
@@ -79,6 +79,7 @@ footer {
     "ROND" 0;
 }
 
+/*to make the footer hover and centered*/
 .footer{
     position: fixed;
     left: 50%;
@@ -92,14 +93,16 @@ footer {
     border-radius: 8px;
 }
 
+/*adds space so bottom navigation doesn't cover credits*/
 .credits{
-    margin-bottom: 100px;
+    margin-bottom: 200px;
 }
 
+/*extra images for personality*/
 .logo{
     position: fixed;
     left: 0%;
-    bottom: 3%;
+    bottom: 40px;
 }
 
 .funnylamb{
@@ -108,6 +111,7 @@ footer {
     bottom: 40px;
 }
 
+/*add the three columns, edited from w3schools*/
 div.flex-container {
   display: flex;
   flex-direction: row;
@@ -118,25 +122,49 @@ div.flex-container > div {
   margin: 10px;
 }
 
+/*mobile view*/
 @media screen and (max-width:1200px) {
   div.flex-container {
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
+
+  /*so navigation overflows on mobile*/
+    ul.topnav {
+        flex-wrap: wrap;
+    }    
+
+    /*so footer navigation gets smaller on mobile*/
+    .mobilenav{
+        font-size: 12px;
+    }
+
+    /*class */
+    .mobileview{
+        width: 92%;
+        max-width: 100%;
+        margin: 0 auto;     
+    }
+
+    .POVITSME{
+    }
 }
 
-.click-through{
+/*make images click through so they dont disrupt*/
+.click-through:hover{
     pointer-events: none;
+    opacity: 0.5;
 }
 
+/*background designs*/
 .greycontainer{
     background-color: rgb(71, 71, 71);
     height: auto;
     width: 450px;
     border: 15px solid rgb(65, 65, 65) ;
     border-radius: 8px;
-    padding: 20px;
+    padding: 60px;
 }
 
 .orangefont{
