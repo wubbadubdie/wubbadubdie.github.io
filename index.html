@@ -3,6 +3,7 @@
 <head>
     <title>ALEN FROY VILLAREAL</title>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,18 +22,18 @@
 <!--NAVIGATION-->
 
 <nav>
-    <div class="beigefont share-tech-mono-regular">
-    <a href="#home">home</a> |
-    <a href="#aboutme">about me</a> |
-    <a href="#portfolio">portfolio</a> |
-    <a href="#contacts">contacts</a> |
-    <a href="#credits">credits</a>
-    </div>
+    <ul class="topnav beigefont share-tech-mono-regular wrapper">
+    <li><a href="#home">home</a></li>
+    <li><a href="#aboutme">about me</a></li>
+    <li><a href="#portfolio">portfolio</a></li>
+    <li><a href="#contacts">contacts</a></li>
+    <li><a href="#credits">credits</a></li>
+    </ul>
 </nav>
 
 <!--MAIN-->
 
-<main class="beigefont share-tech-mono-regular">
+<main class="beigefont share-tech-mono-regular wrapper">
 <!--TAGLINE-->
     <section>
         <div>
@@ -42,45 +43,42 @@
 
 <!--HOME/ LANDING PAGE-->
     <section id="home">
-        <div>
-            <p>enjoyer of nothing, yet everything</p>
-        </div>
+            <p>i enjoy a lot, you just have to ask me</p>
     </section>
 
 <!--ABOUT ME-->
-    <section id="aboutme">
-        <h2>about me</h2>
-        <img src="Image\villareal-idpicture.jpg" width="150px" alt="Alen Photo">
-        <p>I'm Alen Froy S. Villareal, a quiet person working on a Bachelors of Information Systems degree in CIIT. Insert my interests somewhere here.</p>
-    </section>
+    <div class="flex-container">
+        <div class="greycontainer orangefont">
+            <section id="aboutme">
+                <h2>about me</h2>
+                <img src="Image\villareal-idpicture.jpg" width="150px" alt="Alen Photo">
+                <p>I'm Alen Froy S. Villareal, a quiet person working on a Bachelors of Information Systems degree in CIIT. Insert my interests somewhere here.</p>
+            </section>
+        </div>
 
-<!--MY BEST WORKS / CREATIVE PROJECTS / PORTFOLIO-->
-    <section id="portfolio">
-        <div>
-            <h2>portfolio / creative works</h2>
+        <!--MY BEST WORKS / CREATIVE PROJECTS / PORTFOLIO-->
+        <div class="greycontainer orangefont">
+            <section id="portfolio">
+                    <h2>portfolio / creative works</h2>
+            </section>
         </div>
-    </section>
-<!--CONTACT SECTION-->
-    <section id="contacts">
-        <div>
-            <h2>contacts</h2>
-        </div>
-    <section>
-        <div class="container">
-            <div class="card">
-                <h4>Alen Froy Villareal<br>Philippines</h4>
-                <h4>Email</h4>
-                <p>alenfroyvillareal99@gmail.com</p>
-                <h4>Phone</h4>
-                <p>+639452149199</a><br></p>
-                <h4>Profiles</h4>
-                <p><span><a href="https://github.com/wubbadubdie/">GitHub</a></span><br><span><a href="https://www.linkedin.com/in/alen-froy-villareal-4b7757446/">LinkedIn</a></span></p>
-                <p></p>
-            </div>
-        </div>
-    </section>
-    </section>
+    </div>
 
+        <!--CONTACT SECTION-->
+        <section id="contacts">
+                <h2>contacts</h2>
+        <section>
+                    <h4>Alen Froy Villareal<br>Philippines</h4>
+                    <h4>Email</h4>
+                    <p>alenfroyvillareal99@gmail.com</p>
+                    <h4>Phone</h4>
+                    <p>+639452149199</a><br></p>
+                    <h4>Profiles</h4>
+                    <p><span><a href="https://github.com/wubbadubdie/">GitHub</a></span><br><span><a href="https://www.linkedin.com/in/alen-froy-villareal-4b7757446/">LinkedIn</a></span></p>
+                    <p></p>
+                </div>
+        </section>
+        </section>
 <!--CREDITS-->
     <section id="credits">
         <div class="credits">
@@ -93,14 +91,20 @@
 <!--FOOTER-->
 
 <footer>
-    <div class="footer">
-        <a href="#home">home</a> | <a href="#aboutme">about me</a> | <a href="#portfolio">portfolio</a> | <a href="#contacts">contacts</a> | <a href="#credits">credits</a>
+    <div class="footer wrapper">
+        <ul class="topnav beigefont share-tech-mono-regular wrapper">
+            <li><a href="#home">home</a></li>
+            <li><a href="#aboutme">about me</a></li>
+            <li><a href="#portfolio">portfolio</a></li>
+            <li><a href="#contacts">contacts</a></li>
+            <li><a href="#credits">credits</a></li>
+        </ul>
     </div>
-    <div class="logo">
-    <img src="Logo/COOLESTTHINGEVERUntitled1753_20261104112224.png" width="150px" alt="alenlogo">
+    <div class="logo click-through">
+        <img src="Logo/COOLESTTHINGEVERUntitled1753_20261104112224.png" width="150px" alt="alenlogo">
     </div>
-    <div class="funnylamb">
-    <img src="Image\funnylamb.gif" width="120px" alt="cult of the lamb lamb">
+    <div class="funnylamb click-through">
+        <img src="Image\funnylamb.gif" width="120px" alt="cult of the lamb lamb">
     </div>
 </footer>
 
