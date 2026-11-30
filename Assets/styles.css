@@ -162,7 +162,7 @@ div.flex-container > div {
 
 /*background designs*/
 .greycontainer{
-    background-color: rgb(71, 71, 71);
+    background-color: rgba(71, 71, 71, 0.4);
     height: auto;
     width: 450px;
     border: 15px solid rgb(65, 65, 65) ;
@@ -179,7 +179,7 @@ div.flex-container > div {
 }
 
 .greycontainer2{
-    background-color: rgb(71, 71, 71);
+    background-color: rgba(71, 71, 71, 0.4);
     height: auto;
     width: 850px;
     border: 15px solid rgb(65, 65, 65) ;
